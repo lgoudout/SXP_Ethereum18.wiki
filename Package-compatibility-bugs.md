@@ -1,8 +1,8 @@
 Two packages used in the SXP project present compatibility issues with a third one needed for Ethereum implementation :
-* [https://mvnrepository.com/artifact/com.kenai.jxse/jxse](JXSE) (Java implementation of JXTA Protocols)
-* [https://mvnrepository.com/artifact/org.bouncycastle](BouncyCastle)
-* [https://mvnrepository.com/artifact/org.web3j](Web3j)
-[aa](zz)
+* [JXSE](https://mvnrepository.com/artifact/com.kenai.jxse/jxse) (Java implementation of JXTA Protocols)
+* [BouncyCastle](https://mvnrepository.com/artifact/org.bouncycastle)
+* [Web3j](https://mvnrepository.com/artifact/org.web3j)
+
 JXTA (Juxtapose) is an open-source peer-to-peer protocol specification, discontinued as of August 2011.
 BouncyCastle is a crypto API used in a lot of parts of SXP, and Web3j is a package needed for the Ethereum implementation.
 
