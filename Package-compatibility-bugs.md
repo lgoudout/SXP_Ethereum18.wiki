@@ -1,13 +1,12 @@
-`<a>a<\a>`
+Two packages used in the SXP project present compatibility issues with a third one needed for Ethereum implementation :
+* [https://mvnrepository.com/artifact/com.kenai.jxse/jxse](JXSE) (Java implementation of JXTA Protocols)
+* [https://mvnrepository.com/artifact/org.bouncycastle](BouncyCastle)
+* [https://mvnrepository.com/artifact/org.web3j](Web3j)
 
-Difficulté : disk space car projet réseau, impossible d'installer simultanément deux version de SXP
-de plus export JAVA_HOME car jdk mauvaise version
-de plus aucun accès à sudo pour installer de nouveaux packages etc
+JXTA (Juxtapose) is an open-source peer-to-peer protocol specification, discontinued as of August 2011.
+BouncyCastle is a crypto API used in a lot of parts of SXP, and Web3j is a package needed for the Ethereum implementation.
 
-Projet SXP-Ethereum inlançable
-Abandon -> projet sxp classique avec fichiers ethereum
-
-Compatibilité BouncyCastle 
+However, 
 bc version jdkon15 -> jxta X509Principal extends X509Name.CN introuvable
 bc version jdk16 -> web3j cast from ECUtils.KeyPair to WhateverthefuckPair
 bc pas importé -> aucun problème d'importation du package mais courbe inconnue : 256k machin chose
