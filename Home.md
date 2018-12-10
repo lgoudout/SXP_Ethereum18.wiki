@@ -1,1 +1,3 @@
-Welcome to the SXP_Ethereum18 wiki!
+Purpose
+***
+elcome to the SXP_Ethereum18 wiki!
