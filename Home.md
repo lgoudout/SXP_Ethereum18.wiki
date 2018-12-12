@@ -8,7 +8,7 @@ See :
 
 # What's next ? (TODO)
 ## Sum up of what we've done (2018)
-1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).
+1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).\n
 This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...
 * _build.gradle_ file uncorrect (some plugins not existing anymore)
 * very old repositories (deprecated)
