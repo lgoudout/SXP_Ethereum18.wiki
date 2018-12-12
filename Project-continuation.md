@@ -1,6 +1,6 @@
 # Current state and legacy
 
-Not working at all.
+Not working at all. \n
 Only an independent module able to connect to the blockchain and do some stuff with it seems working and is the only little form of hope we have for this project. It doesn't really fills us with determination.
 
 # General ideas
