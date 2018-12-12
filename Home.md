@@ -8,9 +8,9 @@ See :
 
 # Authors
 * CHARRIER Florent
+* FERSULA Jérémy
 * GOUDOUT Lénaïc
 * ROUX Julien
-* FERSULA Jérémy
 
 # Contacts
 
