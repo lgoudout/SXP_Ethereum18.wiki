@@ -9,13 +9,13 @@ See :
 # What's next ? (TODO)
 ## Sum up of what we've done (2018)
 1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).  
-This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...
-* _build.gradle_ file uncorrect (some plugins not existing anymore)
-* very old repositories (deprecated)
-* useless imports in the code
-* wrong JDK used
-* compatibility issues
-* ...
+This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...  
+_build.gradle_ file uncorrect (some plugins not existing anymore)  
+very old repositories (deprecated)  
+useless imports in the code  
+wrong JDK used  
+compatibility issues  
+...  
 
 2. As it seems to be endless, we decided to start over from the original [SXP](https://github.com/pja35/SXP) version.
 Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by step, the other half started to work on a independent module able to interact with a local blockchain, mainly using _Geth_ and _Web3j_.
@@ -24,7 +24,12 @@ Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by st
 
 * The independent module [smartContract_test](https://github.com/lgoudout/SXP_Ethereum18/tree/master/src/main/java/smartContract_test) was developed aside from SXP. Using a local blockchain through _Geth_, this module is able to create new wallets, send/received Ether (ETH), write a SmartContract and interact with it in a very simple way (see details below).
 
-## Main issues
+## About the code
+### What we understood
+** _Geth_ vs _EthereumJ_ **  
+EthereumJ looks a lot more appropriate to Java projects, but is very heavy for the user.  
+-> that's why _Geth_ seems to be a better solution, as a light client.
+
 ### Errors detected
 
 ### What doesn't seems to work
