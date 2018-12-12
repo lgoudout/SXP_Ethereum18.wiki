@@ -4,4 +4,4 @@ Two users, Alice and Bob, would like to exchange some objets between them. First
 ![](http://image.noelshack.com/fichiers/2018/50/2/1544551867-capture.png)
 
 
-http://image.noelshack.com/fichiers/2018/50/3/1544605575-capture.png
+![](http://image.noelshack.com/fichiers/2018/50/3/1544605575-capture.png)
