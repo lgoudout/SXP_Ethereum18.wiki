@@ -8,11 +8,31 @@ See :
 
 # What's next ? (TODO)
 ## Sum up of what we've done (2018)
-First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).
+1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).
 This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...
+* build.gradle file uncorrect (some plugins not existing anymore)
+* very old repositories (deprecated)
+* useless imports in the code
+* wrong JDK used
+* compatibility issues
+* ...
+
+2. As it seems to be endless, we decided to start over from the original [SXP](https://github.com/pja35/SXP) version.
+Half of the team tried to re-implement SXP Ethereum's code to SXP step by step, the other half started to work on a independent module able to interact with a local blockchain, mainly using Geth and Web3j.
+
+2.1. Re-implementing the code from SXP Ethereum seemed to work first, but we finally get back to the same issues from the beginning (see below what we noticed)
+
+2.2. The independent module [smartContract_test](https://github.com/lgoudout/SXP_Ethereum18/tree/master/src/main/java/smartContract_test) was developed aside from SXP. Using a local blockchain through Geth, this module is able to create new wallets, send/received Ether (ETH), write a SmartContract and interact with it in a very simple way (see details below).
+
+## Main issues
+### Errors detected
+
+### What doesn't seems to work
+
+### Other
 
 
-## Advices
+## Advice
 SXP is a huge project, using a lot of external dependencies ! We are not even sure that all of them are still necessary/up to date...
 
 Read the documentation !
