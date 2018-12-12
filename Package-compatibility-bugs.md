@@ -8,7 +8,7 @@ BouncyCastle is a crypto API used in a lot of parts of SXP, and Web3j is a packa
 
 As of the re-implementation of the 2017 BlockChain files into a more recent version of SXP, the most important bugs and errors can be broke down to two compatibility conflict :
 
-## BouncyCastle all versions jdk16 (Last maven release Feb 23, 2011) <-> JXTA
+### BouncyCastle all versions jdk16 (Last maven release Feb 23, 2011) <-> JXTA
 
 
 
@@ -23,7 +23,7 @@ Details : JXTA need to access the field CN in a BouncyCastle object X590Principa
 As JXTA is used in a lot of files in SXP, this compatibility issue prevents the launch of the program - not the build.
 
 
-## BouncyCastle all versions jdkon15 (recent) <-> Web3j
+### BouncyCastle all versions jdkon15 (recent) <-> Web3j
 
 
 Details : A method of Web3j (ECKeyPair.create) needs a cast of BC objects but can't do so : 
@@ -38,4 +38,5 @@ Details : A method of Web3j (ECKeyPair.create) needs a cast of BC objects but ca
 -> bc-java/prov/src/main/java/org/bouncycastle/jcajce/provider/asymmetric/ec/BCECPrivateKey.java
 
 
+SXP without BlockChain files works (kind of) normally (few unit tests bugs). But it is not possible to create a key pair (private/public) using web3j and a sun.security.krb5.Credential .
 
