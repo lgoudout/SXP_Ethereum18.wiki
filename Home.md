@@ -39,12 +39,12 @@ SXP is a huge project, using a lot of external dependencies ! We are not even su
 It takes time and it's not the funniest part, but READ carefully [SXP's wiki](https://github.com/pja35/SXP/wiki), especially the "Understand the code" part !
 
 **Use the right JDK !**  
-On the University's computers, the wrong JDK was used by default. Here, we need to use the version 1.8, so download the right package on _Oracle_ website, and use the following command if you try to launch the project from a Ubuntu command prompt :
-export JAVA_HOME="/amuhome/... path_to .../jdk1.8.0_181" (adapt file name following the downloaded version)
+On the University's computers, the wrong JDK was used by default. Here, we need to use the version 1.8, so download the right package on _Oracle_ website, and use the following command if you try to launch the project from a Ubuntu command prompt :  
+`export JAVA_HOME="/amuhome/... path_to .../jdk1.8.0_181"` (adapt file name following the downloaded version)
 
 **Use Eclipse properly !**  
 -> from Project Explorer / Right-click / Import > Git > Projects from Git > Clone URI > etc.
-Once you've import the project, right-click on it and choose Configure > _Convert to Gradle Project_ (You need to have Gradle installed on your _Eclipse_ environment).
+Once you've import the project, right-click on it and choose Configure > _Convert to Gradle Project_ (You need to have Gradle installed on your _Eclipse_ environment).  
 By doing this, you can manage the compilation settings modifying the _build.gradle_ file. After each alteration, save it and refresh your gradle project (on the project : Right-click / Gradle > _Refresh Gradle Project_).
 
 # Authors
