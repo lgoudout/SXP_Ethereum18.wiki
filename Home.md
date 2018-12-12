@@ -10,12 +10,12 @@ See :
 ## Sum up of what we've done (2018)
 1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).
 This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...
-** _build.gradle_ file uncorrect (some plugins not existing anymore)
-** very old repositories (deprecated)
-** useless imports in the code
-** wrong JDK used
-** compatibility issues
-** ...
+* _build.gradle_ file uncorrect (some plugins not existing anymore)
+* very old repositories (deprecated)
+* useless imports in the code
+* wrong JDK used
+* compatibility issues
+* ...
 
 2. As it seems to be endless, we decided to start over from the original [SXP](https://github.com/pja35/SXP) version.
 Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by step, the other half started to work on a independent module able to interact with a local blockchain, mainly using _Geth_ and _Web3j_.
