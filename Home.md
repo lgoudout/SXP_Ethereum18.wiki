@@ -10,12 +10,12 @@ See :
 ## Sum up of what we've done (2018)
 1. First of all, we started from the last version we had of SXP, which was [SXP-Ethereum](https://github.com/Swaxxx/SXP-Ethereum).
 This version never started on any of our computer. We tried during almost two months to fix issues one by one, but as soon as fixed a bug, a new one appeared...
-* _build.gradle_ file uncorrect (some plugins not existing anymore)
-* very old repositories (deprecated)
-* useless imports in the code
-* wrong JDK used
-* compatibility issues
-* ...
+- _build.gradle_ file uncorrect (some plugins not existing anymore)
+- very old repositories (deprecated)
+- useless imports in the code
+- wrong JDK used
+- compatibility issues
+- ...
 
 2. As it seems to be endless, we decided to start over from the original [SXP](https://github.com/pja35/SXP) version.
 Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by step, the other half started to work on a independent module able to interact with a local blockchain, mainly using _Geth_ and _Web3j_.
@@ -35,14 +35,14 @@ Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by st
 ## Advice
 SXP is a huge project, using a lot of external dependencies ! We are not even sure that all of them are still necessary/up to date...
 
-Read the documentation !
+**Read the documentation !**
 It takes time and it's not the funniest part, but READ carefully [SXP's wiki](https://github.com/pja35/SXP/wiki), especially the "Understand the code" part !
 
-Use the right JDK !
+**Use the right JDK !**
 On the University's computers, the wrong JDK was used by default. Here, we need to use the version 1.8, so download the right package on _Oracle_ website, and use the following command if you try to launch the project from a Ubuntu command prompt :
 export JAVA_HOME="/amuhome/... path_to .../jdk1.8.0_181" (adapt file name following the downloaded version)
 
-Use Eclipse properly !
+**Use Eclipse properly !**
 -> from Project Explorer / Right-click / Import > Git > Projects from Git > Clone URI > etc.
 Once you've import the project, right-click on it and choose Configure > _Convert to Gradle Project_ (You need to have Gradle installed on your _Eclipse_ environment).
 By doing this, you can manage the compilation settings modifying the _build.gradle_ file. After each alteration, save it and refresh your gradle project (on the project : Right-click / Gradle > _Refresh Gradle Project_).
