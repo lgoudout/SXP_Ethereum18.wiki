@@ -33,10 +33,7 @@ More info about this here https://github.com/ethereum/ethereumj/issues/602
 
 ### Errors detected
 
-### What doesn't seems to work
-
-### Other
-
+see [Package compatibility issue](https://github.com/lgoudout/SXP_Ethereum18/wiki/Package-compatibility-issue)
 
 ## Advice
 SXP is a huge project, using a lot of external dependencies ! We are not even sure that all of them are still necessary/up to date...
@@ -64,5 +61,7 @@ All the info in the wiki of the precedent team ([here](https://github.com/Swaxxx
 * ROUX Julien
 
 # Contacts
-
-**No PLEASE**
+* florent.charrier@etu.univ-amu.fr
+* jeremy.fersula@etu.univ-amu.fr
+* lenaic.goudout@etu.univ-amu.fr
+* julien.roux.1@etu.univ-amu.fr
