@@ -26,9 +26,10 @@ Half of the team tried to re-implement _SXP Ethereum_'s code to _SXP_ step by st
 
 ## About the code
 ### What we understood
-** Geth vs EthereumJ **  
-EthereumJ looks a lot more appropriate to Java projects, but is very heavy for the user.  
--> that's why _Geth_ seems to be a better solution, as a light client.
+** Web3j vs EthereumJ **  
+EthereumJ looks a lot more appropriate to Java projects, but is very heavy for the user as it's apparently not compatible with the light client protocol.  
+-> that's why _web3j_ seems to be a better solution, as you can interact with the light client.  
+More info about this here https://github.com/ethereum/ethereumj/issues/602 
 
 ### Errors detected
 
@@ -51,6 +52,10 @@ On University's computers, the wrong JDK was used by default. Here, we need to u
 -> from Project Explorer / Right-click / Import > Git > Projects from Git > Clone URI > etc.
 Once you've import the project, right-click on it and choose Configure > _Convert to Gradle Project_ (You need to have Gradle installed on your _Eclipse_ environment).  
 By doing this, you can manage the compilation settings modifying the _build.gradle_ file. After each alteration, save it and refresh your gradle project (on the project : Right-click / Gradle > _Refresh Gradle Project_).
+
+**Get familiar with the Blockchain, Ethereum and all the tools related to them**  
+The blockchain technology is something pretty new (well actually not, but let's say it became "mainstream" only recently with the emergence of cryptocurrency) and there's a lot of complexe aspect about it that you need to be familiar with.  
+All the info in the wiki of the precedent team ([here](https://github.com/Swaxxx/SXP-Ethereum/wiki)) are good and you should read it. You should also try to get familiar with web3j, find tutorials, build your own smart contract and try to interact with them to understand how it works.
 
 # Authors
 * CHARRIER Florent
