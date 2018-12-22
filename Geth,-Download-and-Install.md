@@ -1,7 +1,7 @@
-# Dowload
+# Dowload link
 Dowload Geth at the following URI : https://geth.ethereum.org/downloads/
 
-# Set up and use
+# Setup and use
 In the user's home directory, create a folder : C:\Users\currentUser> mkdir myBlockChain\chaindata\
 Copy file "genesis.json" from "...\SXP_Ethereum18\src\main\java\smartContract_test\"
 	to "C:\Users\currentUser\myBlockChain\"
